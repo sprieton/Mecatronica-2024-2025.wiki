@@ -20,6 +20,7 @@ x = 1
 int i = 0;
 ```
 > citas y enlaces a imagenes
+
 ![](https://book.git-scm.com/images/logos/downloads/Git-Icon-1788C.png)
 
 | y | muchas | cosas | `print{"mas"}` |
