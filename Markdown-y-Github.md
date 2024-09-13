@@ -4,7 +4,7 @@ En esta sesión de clase hemos aprendido a usar Markdown y Github en VSCode.
 En esta sección de la clase revisionamos github y practicamos la creación de un repo, este repo vaya, el aprendizaje nuevo fue descubrir su utilidad en VSCode y sus posibilidades, añadiendo de forma gráfica y utilizando al fin y al cabo github sin comandos.
 
 ## Markdown
-Esta parte de Markdwon la manejo menos, me ha sido muy util entender que es un metalenguaje (bueno, simpplificado) y por lo tanto comprender mejor la forma de escribir en este lenguaje.
+Esta parte de Markdwon la manejo menos, me ha sido muy util entender que es un metalenguaje (bueno, simplificado) y por lo tanto comprender mejor la forma de escribir en este lenguaje.
 #### Una prueba de distintas cosas aprendidas
 * Son cada una de las 
 ** Herramientas dadas en la sesión
