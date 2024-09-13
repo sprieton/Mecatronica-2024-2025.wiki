@@ -16,7 +16,7 @@ Esta parte de Markdwon la manejo menos, me ha sido muy util entender que es un m
 x = 1
 ```
 ```c
-// en el codigo que quiera
+// en el lenguaje que quiera
 int i = 0;
 ```
 > citas y enlaces a imagenes
