@@ -19,7 +19,7 @@ x = 1
 // en el codigo que quiera
 int i = 0;
 ```
-enlaces a imagenes
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fbook.git-scm.com%2Fdownloads%2Flogos&psig=AOvVaw3wa2rUQPJMb2Ym0bPyTBuL&ust=1726309921958000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMjA_d7bv4gDFQAAAAAdAAAAABAE
+> citas y enlaces a imagenes
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fbook.git-scm.com%2Fdownloads%2Flogos&psig=AOvVaw3wa2rUQPJMb2Ym0bPyTBuL&ust=1726309921958000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMjA_d7bv4gDFQAAAAAdAAAAABAE)
 
 | y | muchas | cosas | `print{"mas"}` |
