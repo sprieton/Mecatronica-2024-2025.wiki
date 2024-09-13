@@ -23,4 +23,5 @@ int i = 0;
 
 ![](https://book.git-scm.com/images/logos/downloads/Git-Icon-1788C.png)
 
-| y | muchas | cosas | `print{"mas"}` |
+| y | muchas |
+| cosas | `print{"mas"}` |
