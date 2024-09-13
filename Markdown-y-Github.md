@@ -25,4 +25,4 @@ int i = 0;
 
 | y | muchas |
 |---|--------|
-| cosas | `print{"mas"}` |
+| cosas | `print{"más"}` |
