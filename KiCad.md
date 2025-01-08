@@ -5,5 +5,8 @@ KiCad es una herramienta muy útil cuando trabajas en proyectos de mecatrónica,
 Queda clara la utilidad de KiCad para hacer PCB y en el caso de un proyeecto muy compacto como puede ser perfectamente una IoT, cualquier proyecto de los que hemos visto en este curso o una producción en masa parece muy útil poder diseñar estos esquemas y mandarlos a producción.
 
 <p align="center">
-  <img src="KiCad/KiCad_logo.png" alt="Logo KiCad" width="50%">
+  <img src="KiCad/KiCad-Logo.png" alt="Logo KiCad" width="50%">
 </p>
+![KiCad-Logo](https://github.com/user-attachments/assets/0cd71962-136b-4744-bb2b-52957eebf474)
+
+![](KiCad/KiCad-Logo.png)
